@@ -54,9 +54,10 @@ list:
 # banner too — no template edit, same as everything else here.
 putnam:
   date: "Saturday 5 December 2026"
-  time: "9:00 a.m. to 6:15 p.m."
+  time: "10:00 a.m. to 6:15 p.m."
+  arrive: "9:40 a.m."
   # Building and room. Leave empty until booked; the page then says "to be announced".
-  room: ""
+  room: "FLN 4.01.20, the Mathematics Seminar Room (Flawn Sciences Building)"
   deadline: "Thursday 3 December 2026"
 
 department:

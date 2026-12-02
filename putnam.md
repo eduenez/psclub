@@ -14,11 +14,12 @@ description: >-
   <dt>Date</dt>
   <dd><strong>{{ putnam.date }}</strong></dd>
   <dt>Time</dt>
-  <dd><strong>{{ putnam.time }}</strong> (Central)</dd>
+  <dd><strong>{{ putnam.time }}</strong> (Central){% if putnam.arrive %};
+      please arrive by <strong>{{ putnam.arrive }}</strong>{% endif %}</dd>
   <dt>Place</dt>
   <dd>{% if putnam.room != "" and putnam.room %}<strong>{{ putnam.room }}</strong>{% else %}Room to be announced{% endif %}</dd>
   <dt>Format</dt>
-  <dd>Four ninety-minute sessions with breaks between them.
+  <dd>Four ninety-minute sessions with breaks between them (schedule below).
       A student who leaves the room during a session may not return to it.</dd>
   <dt>Register by</dt>
   <dd><strong>{{ putnam.deadline }}</strong> (UTSA&rsquo;s deadline)</dd>
@@ -46,6 +47,29 @@ one, and ours lets us arrange a room and materials before the Saturday.
 
 **Note:** Sign-up *must* be done individually using the link above.
 Sign-in sheets for PS Club do *not* serve as registration.
+
+## On the day
+
+| Session | Time                 |
+|---------|----------------------|
+| A       | 10:00–11:30 a.m.     |
+| B       | 11:45 a.m.–1:15 p.m. |
+| Lunch   | 1:15–3:00 p.m.       |
+| C       | 3:00–4:30 p.m.       |
+| D       | 4:45–6:15 p.m.       |
+
+The sessions run at the same moment across North America, so they start on
+time and do not wait for latecomers.
+
+**Bring** your own pens or pencils and your UTSA ID, and nothing else.
+Paper is provided.
+
+**No electronic devices** of any kind are allowed in the exam room: no phones,
+calculators, smartwatches, earbuds or laptops. They are handed in at check-in
+and kept in a separate room, available only during the lunch break.
+
+**Food:** light snacks, drinks and a boxed lunch are provided.
+Registered students receive the lunch menu by e-mail.
 
 ## Registration eligibility
 
